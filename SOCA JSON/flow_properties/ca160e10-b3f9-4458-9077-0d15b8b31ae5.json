@@ -1,0 +1,1 @@
+{"@type":"FlowProperty","@id":"ca160e10-b3f9-4458-9077-0d15b8b31ae5","name":"Power","category":"Technical flow properties","version":"02.08.000","flowPropertyType":"PHYSICAL_QUANTITY","unitGroup":{"@type":"UnitGroup","@id":"d2779afe-bb00-48fe-9533-63cd0b3048dc","name":"Units of power","category":"Technical unit groups"}}

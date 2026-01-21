@@ -1,0 +1,51 @@
+0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+Social assessment,,,,,,,,,,,,,,,,,
+,,,,Activity value,Raw value,NOP,HO,MO,LO,NOR,VLR,LR,MR,HR,VHR,ND,
+Children,,,,,,0,0,0,0,0,0.6550034075458958,0.10483506605656401,0.10909258816661928,0.018649251315148985,0.0013889300582656877,0.11103075685750631,0.0
+,Education,,,,,0,0,0,0,0,0.7420454976156398,0.14191992805258144,0.0732133390034596,0.040290345643620024,0.002504323098541454,2.656658615782248e-05,0.0
+,,"Mean years of schooling, total",,0.57434 work hours [h],12.06736 [years],0,0,0,0,0,0.7648333716326171,0.008595997396590945,0.19465681181729502,0.025258312527431114,0.006628940039908088,2.656658615782252e-05,0.0
+,,,"methanol production, biomass gasification | methanol, from biomass | Cutoff, U - RoW",0.07945,12.67000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"synthetic gas production, from wood, at fluidized bed gasifier | synthetic gas | Cutoff, U - RoW",0.13912,12.73000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"structural timber production | wood chips, dry, measured as dry mass | Cutoff, U - RoW",0.00100,13.58000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"urea formaldehyde resin production | urea formaldehyde resin | Cutoff, U - RoW",0.00293,12.67000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"diesel production, low-sulfur, petroleum refinery operation | diesel, low-sulfur | Cutoff, U - CO",0.00207,8.86000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"hard coal mine operation and hard coal preparation | hard coal | Cutoff, U - CN",0.00111,8.11000,0,0,0,0,0,0,0,0,1,0,0,0.0
+,,,"onshore petroleum field infrastructure construction | onshore petroleum field infrastructure | Cutoff, U - GLO",0.00183,9.63000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"wood chips production, softwood, at sawmill | wood chips, wet, measured as dry mass | Cutoff, U - RoW",0.00221,13.87000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"chemical factory construction, organics | chemical factory, organics | Cutoff, U - RoW",0.00182,13.58000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"hard coal mine operation and hard coal preparation | hard coal | Cutoff, U - RU",0.00074,12.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"synthetic gas factory construction | synthetic gas factory | Cutoff, U - RoW",0.00476,13.58000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"heat and power co-generation, hard coal | electricity, high voltage | Cutoff, U - RU",0.00070,12.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"softwood forestry, spruce, sustainable forest management | sawlog and veneer log, softwood, measured as solid wood under bark | Cutoff, U - RoW",0.00279,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"softwood forestry, spruce, sustainable forest management | wood chips, wet, measured as dry mass | Cutoff, U - RoW",0.00487,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"hardwood forestry, beech, sustainable forest management | wood chips, wet, measured as dry mass | Cutoff, U - RoW",0.00190,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"hardwood forestry, beech, sustainable forest management | sawlog and veneer log, hardwood, measured as solid wood under bark | Cutoff, U - RoW",0.00349,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"electricity production, nuclear, pressure water reactor | electricity, high voltage | Cutoff, U - RU",0.00087,12.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"transport, freight, lorry, all sizes, EURO 3 to generic market for transport, freight, lorry, unspecified | transport, freight, lorry, diesel, unspecified | Cutoff, U - RoW",0.00083,12.67000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"treatment of inert waste, inert material landfill | inert waste, for final disposal | Cutoff, U - RoW",0.00271,13.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"softwood forestry, pine, sustainable forest management | sawlog and veneer log, softwood, measured as solid wood under bark | Cutoff, U - RoW",0.00091,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"softwood forestry, pine, sustainable forest management | wood chips, wet, measured as dry mass | Cutoff, U - RoW",0.00260,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"sawing, hardwood | slab and siding, hardwood, wet, measured as dry mass | Cutoff, U - RoW",0.00120,13.87000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"wood chipping, mobile chipper, at forest road | wood chipping, chipper, mobile, diesel, at forest road | Cutoff, U - RoW",0.00061,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"heat and power co-generation, natural gas, conventional power plant, 100MW electrical | heat, district or industrial, natural gas | Cutoff, U - RU",0.00082,12.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"heat and power co-generation, natural gas, conventional power plant, 100MW electrical | electricity, high voltage | Cutoff, U - RU",0.00297,12.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"electricity voltage transformation from high to medium voltage | electricity, medium voltage | Cutoff, U - RU",0.00694,12.41000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"zeolite production, powder | zeolite, powder | Cutoff, S - RoW",0.00069,10.61000,0,0,0,0,0,0,1,0,0,0,0,0.0
+,,,"onshore well production, oil/gas | onshore well, oil/gas | Cutoff, U - GLO",0.00124,9.63000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"board, softwood, raw, kiln drying to u=10% | sawnwood, board, softwood, raw, dried (u=10%) | Cutoff, U - RoW",0.00068,13.87000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"sawing, softwood | slab and siding, softwood, wet, measured as dry mass | Cutoff, U - RoW",0.00114,13.87000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"sawing, softwood | sawnwood, softwood, raw | Cutoff, U - RoW",0.00135,13.87000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"chemical production, inorganic | chemical, inorganic | Cutoff, U - GLO",0.00108,12.67000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"urea production | urea | Cutoff, U - RoW",0.00065,12.67000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"petroleum and gas production, onshore | petroleum | Cutoff, U - CO",0.00202,8.86000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"electricity voltage transformation from high to medium voltage | electricity, medium voltage | Cutoff, U - CN-ECGC",0.00068,8.11000,0,0,0,0,0,0,0,0,1,0,0,0.0
+,,,"road construction | road | Cutoff, U - RoW",0.00082,14.26000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"treatment of spoil from hard coal mining, in surface landfill | spoil from hard coal mining | Cutoff, U - GLO",0.00885,10.23000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"treatment of spoil from lignite mining, in surface landfill | spoil from lignite mining | Cutoff, U - GLO",0.01091,10.23000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"plywood production | wood chips, dry, measured as dry mass | Cutoff, U - RoW",0.00961,13.58000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"transport, freight, lorry, all sizes, EURO 4 to generic market for transport, freight, lorry, unspecified | transport, freight, lorry, diesel, unspecified | Cutoff, U - RoW",0.00070,12.67000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"hardwood forestry, birch, sustainable forest management | wood chips, wet, measured as dry mass | Cutoff, U - RoW",0.04919,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"hardwood forestry, birch, sustainable forest management | sawlog and veneer log, hardwood, measured as solid wood under bark | Cutoff, U - RoW",0.00227,10.02000,0,0,0,0,0,0,0,1,0,0,0,0.0
+,,,"furniture production, wooden | wood chips, dry, measured as dry mass | Cutoff, U - GLO",0.00081,11.14000,0,0,0,0,0,0,1,0,0,0,0,0.0
+,,,"three and five layered board production | wood chips, dry, measured as dry mass | Cutoff, U - RoW",0.00457,13.58000,0,0,0,0,0,1,0,0,0,0,0,0.0
+,,,"synthetic gas production, from wood, at fixed bed gasifier | synthetic gas | Cutoff, U - RoW",0.13912,12.73000,0,0,0,0,0,1,0,0,0,0,0,0.0

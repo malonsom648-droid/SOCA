@@ -1,0 +1,69 @@
+name,id,folder,file,matches
+"synthetic fuel production, from coal, high temperature Fischer-Tropsch operations | methanol | Cutoff, U",0118861a-1240-3ead-b42a-8e6084302683,processes,0118861a-1240-3ead-b42a-8e6084302683.json,methanol
+"market for methanol | methanol | Cutoff, U",03770916-5997-3c8e-9848-48a7c2259f5d,processes,03770916-5997-3c8e-9848-48a7c2259f5d.json,methanol
+"sulfate pulp production, from hardwood, bleached | methanol, from biomass | Cutoff, U",036f5784-ed37-3733-bfad-ed996c2531bc,processes,036f5784-ed37-3733-bfad-ed996c2531bc.json,methanol
+"sulfate pulp production, from hardwood, bleached | methanol, from biomass | Cutoff, U",05132bfc-1980-3996-bc2c-1d3e90940003,processes,05132bfc-1980-3996-bc2c-1d3e90940003.json,methanol
+"methanol production, from natural gas reforming | methanol | Cutoff, U",072b23c8-9321-3006-a23a-8e9b8a1da395,processes,072b23c8-9321-3006-a23a-8e9b8a1da395.json,methanol
+"methanol production, from natural gas reforming | methanol | Cutoff, U",0ec44614-9909-3721-b1b2-cab99d48f67a,processes,0ec44614-9909-3721-b1b2-cab99d48f67a.json,methanol
+"methanol production, biomass gasification | methanol, from biomass | Cutoff, U",11a1d028-5637-335f-9af7-1df85435add5,processes,11a1d028-5637-335f-9af7-1df85435add5.json,methanol
+"methanol factory construction | methanol factory | Cutoff, U",241f7926-3b42-321b-931a-4969d5e19ec9,processes,241f7926-3b42-321b-931a-4969d5e19ec9.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | propionic acid | Cutoff, U",2efdf484-df76-3bee-992a-8fa0a55badc2,processes,2efdf484-df76-3bee-992a-8fa0a55badc2.json,methanol
+"propylene production, from methanol-to-propylene conversion | propylene | Cutoff, U",34292295-d014-31a5-85b9-476970b65a9d,processes,34292295-d014-31a5-85b9-476970b65a9d.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | propionic acid | Cutoff, U",37582434-3ec5-37c7-900a-3db1c5de1f38,processes,37582434-3ec5-37c7-900a-3db1c5de1f38.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 1.51 | hydrogen, gaseous, low pressure | Cutoff, U",377fa384-38b1-3c64-b014-ba70405bfc6b,processes,377fa384-38b1-3c64-b014-ba70405bfc6b.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 0.67 | ethylene | Cutoff, U",3bce6dac-0916-326c-9944-43964ffee62a,processes,3bce6dac-0916-326c-9944-43964ffee62a.json,methanol
+"formaldehyde production, methanol oxidation | formaldehyde | Cutoff, U",45ca1ba7-1afb-331f-80d2-ba38fd557660,processes,45ca1ba7-1afb-331f-80d2-ba38fd557660.json,methanol
+"dimethyl ether production, from methanol dehydration | dimethyl ether | Cutoff, U",4a3f84d6-fdf9-38ad-8cfc-e38d4639aa75,processes,4a3f84d6-fdf9-38ad-8cfc-e38d4639aa75.json,methanol
+"methyl acrylate production, methanol esterification with acrylic acid | methyl acrylate | Cutoff, U",4a45fe8f-512c-3048-a9a5-cbbc95e9fa02,processes,4a45fe8f-512c-3048-a9a5-cbbc95e9fa02.json,methanol
+"formaldehyde production, methanol oxidation | formaldehyde | Cutoff, U",54031843-73c7-3fb7-b582-7a0ee427832b,processes,54031843-73c7-3fb7-b582-7a0ee427832b.json,methanol
+"sulfate pulp production, from softwood, bleached | methanol, from biomass | Cutoff, U",5679c42c-3354-360a-a97b-5b53d497e32f,processes,5679c42c-3354-360a-a97b-5b53d497e32f.json,methanol
+"methanol production, from natural gas reforming | methanol | Cutoff, U",5d5caffa-ac46-3e4a-ac8c-64feb7e00997,processes,5d5caffa-ac46-3e4a-ac8c-64feb7e00997.json,methanol
+"propylene production, from methanol-to-propylene conversion | ethylene | Cutoff, U",5dbe7ec8-8b74-3f18-b3ac-0cfcc541da31,processes,5dbe7ec8-8b74-3f18-b3ac-0cfcc541da31.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 1.51 | propylene | Cutoff, U",651bcb1e-5357-3361-b885-08f2af3729cc,processes,651bcb1e-5357-3361-b885-08f2af3729cc.json,methanol
+"methyl acrylate production, methanol esterification with acrylic acid | methyl acrylate | Cutoff, U",6bb08a02-6684-3227-9efa-13a18675703d,processes,6bb08a02-6684-3227-9efa-13a18675703d.json,methanol
+"market for methanol factory | methanol factory | Cutoff, U",70391112-ff97-31be-882b-d631d315618b,processes,70391112-ff97-31be-882b-d631d315618b.json,methanol
+"methanol to generic market for solvent for chromatography analysis | solvent for chromatography analysis | Cutoff, U",75b5f4bf-1e07-3803-bfe2-2b1ba190a01c,processes,75b5f4bf-1e07-3803-bfe2-2b1ba190a01c.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 0.67 | liquefied petroleum gas | Cutoff, U",796e47c4-4e5f-3f70-a7fd-49216ef3e314,processes,796e47c4-4e5f-3f70-a7fd-49216ef3e314.json,methanol
+"acetic acid production, from high-pressure methanol carbonylation | acetic acid | Cutoff, U",7a36b102-1487-3f34-a838-bfc1aee61695,processes,7a36b102-1487-3f34-a838-bfc1aee61695.json,methanol
+"dimethyl ether production, from methanol dehydration | dimethyl ether | Cutoff, U",7b56f2d5-4910-372b-bbd9-e6a954fd5a31,processes,7b56f2d5-4910-372b-bbd9-e6a954fd5a31.json,methanol
+"acetic acid production, from high-pressure methanol carbonylation | acetic acid | Cutoff, U",7d4c78ef-0d61-3b0f-be05-bc3632d98dcf,processes,7d4c78ef-0d61-3b0f-be05-bc3632d98dcf.json,methanol
+"acetic acid production, from high-pressure methanol carbonylation | acetic acid | Cutoff, U",7f8bdb4a-3359-3464-8392-f7ef68bbfd1b,processes,7f8bdb4a-3359-3464-8392-f7ef68bbfd1b.json,methanol
+"propylene production, from methanol-to-propylene conversion | electricity, medium voltage | Cutoff, U",81c41e22-2e03-3d06-84dc-cbc7cd80c7b0,processes,81c41e22-2e03-3d06-84dc-cbc7cd80c7b0.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 1.51 | ethylene | Cutoff, U",823c81cc-82ac-33b6-b389-ab39bd847802,processes,823c81cc-82ac-33b6-b389-ab39bd847802.json,methanol
+"methanol production, from coal gasification | methanol | Cutoff, U",83b15dda-0add-3d13-95f3-712e8841a5d1,processes,83b15dda-0add-3d13-95f3-712e8841a5d1.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | propionic acid | Cutoff, U",8a1a6617-8ce1-3e80-a22e-e30177e28753,processes,8a1a6617-8ce1-3e80-a22e-e30177e28753.json,methanol
+"formaldehyde production, methanol oxidation | steam, in chemical industry | Cutoff, U",8c68461e-a2db-3514-b9e7-39b00fa7b355,processes,8c68461e-a2db-3514-b9e7-39b00fa7b355.json,methanol
+"acetic acid production, from high-pressure methanol carbonylation | acetic acid | Cutoff, U",903f3b06-8240-3731-bed7-053676f15b55,processes,903f3b06-8240-3731-bed7-053676f15b55.json,methanol
+"sulfate pulp production, from softwood, bleached | methanol, from biomass | Cutoff, U",97b05002-bd40-37f8-943a-5e8792305db6,processes,97b05002-bd40-37f8-943a-5e8792305db6.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | acetic acid | Cutoff, U",9d823fb1-6744-3ff7-b859-3d9a3e07b022,processes,9d823fb1-6744-3ff7-b859-3d9a3e07b022.json,methanol
+"methanol production, biomass gasification | methanol, from biomass | Cutoff, U",9ddb88a6-c211-32d7-ad10-223c65b7eb4a,processes,9ddb88a6-c211-32d7-ad10-223c65b7eb4a.json,methanol
+"methyl chloride production, from methanol hydrochlorination | methyl chloride | Cutoff, U",9fb2b57c-df0c-3349-bbf7-9de13f9c63f3,processes,9fb2b57c-df0c-3349-bbf7-9de13f9c63f3.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | propionic acid | Cutoff, U",a3421c4a-af76-3e64-88ba-ba160ce98c4e,processes,a3421c4a-af76-3e64-88ba-ba160ce98c4e.json,methanol
+"market for methanol | methanol | Cutoff, U",a542813e-c7dc-3c7e-9fa9-acc8272ebdd5,processes,a542813e-c7dc-3c7e-9fa9-acc8272ebdd5.json,methanol
+"methanol production, from natural gas reforming | methanol | Cutoff, U",a5b71d08-570a-3955-9303-cf48e38e7bee,processes,a5b71d08-570a-3955-9303-cf48e38e7bee.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 1.51 | butene, mixed | Cutoff, U",a8f79678-68cb-358e-a916-ab842a67791f,processes,a8f79678-68cb-358e-a916-ab842a67791f.json,methanol
+"methyl chloride production, from methanol hydrochlorination | methyl chloride | Cutoff, U",ae4c9e34-a8ca-3146-b48b-cde906466560,processes,ae4c9e34-a8ca-3146-b48b-cde906466560.json,methanol
+"methyl acrylate production, methanol esterification with acrylic acid | methyl acrylate | Cutoff, U",af9f74d5-ed6a-31ea-a0b6-1f48c8caaead,processes,af9f74d5-ed6a-31ea-a0b6-1f48c8caaead.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | propionic acid | Cutoff, U",b7ed1747-8014-381c-99f0-351650af3ca8,processes,b7ed1747-8014-381c-99f0-351650af3ca8.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | acetic acid | Cutoff, U",b8a6781d-4834-3f73-a102-dc88d9fb4d56,processes,b8a6781d-4834-3f73-a102-dc88d9fb4d56.json,methanol
+"dimethyl ether production, from methanol dehydration | dimethyl ether | Cutoff, U",c1b8ebf2-74bb-39b6-9b92-40b6ce8a572a,processes,c1b8ebf2-74bb-39b6-9b92-40b6ce8a572a.json,methanol
+"acetic acid production, from high-pressure methanol carbonylation | acetic acid | Cutoff, U",c1dbdb3e-af82-30e2-82a9-d24e88a42548,processes,c1dbdb3e-af82-30e2-82a9-d24e88a42548.json,methanol
+"methyl acetate production, methanol esterification with acetic acid, via reactive distillation | methyl acetate | Cutoff, U",c22951ee-d05a-3326-8546-d5a46e47d8a4,processes,c22951ee-d05a-3326-8546-d5a46e47d8a4.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | acetic acid | Cutoff, U",c485e474-5083-3f2c-939a-83167ecb2cd5,processes,c485e474-5083-3f2c-939a-83167ecb2cd5.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 1.51 | electricity, medium voltage | Cutoff, U",c48da66e-0135-3959-b8ed-1cddd2d15d8d,processes,c48da66e-0135-3959-b8ed-1cddd2d15d8d.json,methanol
+"methyl acrylate production, methanol esterification with acrylic acid | methyl acrylate | Cutoff, U",c698510d-6397-3179-bc59-ed3e58b429d8,processes,c698510d-6397-3179-bc59-ed3e58b429d8.json,methanol
+"formaldehyde production, methanol oxidation | steam, in chemical industry | Cutoff, U",c78b824d-90a9-3bdb-add9-843f20509e41,processes,c78b824d-90a9-3bdb-add9-843f20509e41.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | acetic acid | Cutoff, U",cba2eb16-e584-3108-bf14-deebd9d59783,processes,cba2eb16-e584-3108-bf14-deebd9d59783.json,methanol
+"acetic acid production, from low-pressure methanol carbonylation | acetic acid | Cutoff, U",cf7deaaa-ea0a-39dd-bf82-c48d453c4a5a,processes,cf7deaaa-ea0a-39dd-bf82-c48d453c4a5a.json,methanol
+"methanol production, from coal gasification | methanol | Cutoff, U",d170bbd9-3a8e-320b-a7ff-f3b40d9293eb,processes,d170bbd9-3a8e-320b-a7ff-f3b40d9293eb.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 0.67 | propylene | Cutoff, U",dc1e434f-0d2c-31c0-b780-56ad0142d736,processes,dc1e434f-0d2c-31c0-b780-56ad0142d736.json,methanol
+"market for methanol, from biomass | methanol, from biomass | Cutoff, U",de275c9b-fb80-3818-b660-1af8c167c47f,processes,de275c9b-fb80-3818-b660-1af8c167c47f.json,methanol
+"market for methanol, from biomass | methanol, from biomass | Cutoff, U",e1d2b20d-bc23-362e-9c37-20ad6b4a175b,processes,e1d2b20d-bc23-362e-9c37-20ad6b4a175b.json,methanol
+"market for methanol | methanol | Cutoff, U",e6a33dad-5095-30e5-8378-3f2aec382e49,processes,e6a33dad-5095-30e5-8378-3f2aec382e49.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 0.67 | pentane | Cutoff, U",e75f3751-492c-3f1b-9a26-90e2130e287f,processes,e75f3751-492c-3f1b-9a26-90e2130e287f.json,methanol
+"methyl chloride production, from methanol hydrochlorination | methyl chloride | Cutoff, U",e839a101-9a77-3764-9114-53cd8a06f1e7,processes,e839a101-9a77-3764-9114-53cd8a06f1e7.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 0.67 | petrol, low-sulfur | Cutoff, U",f1399345-a1fe-3d02-a2ee-d1d19fe59ab8,processes,f1399345-a1fe-3d02-a2ee-d1d19fe59ab8.json,methanol
+"light olefins production, from methanol-to-olefins conversion, ethylene-to-propylene ratio of 1.51 | pentane | Cutoff, U",f35fc427-0839-385c-be72-f07d97385ae0,processes,f35fc427-0839-385c-be72-f07d97385ae0.json,methanol
+"methyl acetate production, methanol esterification with acetic acid, via reactive distillation | methyl acetate | Cutoff, U",f3b194e2-8b92-3289-8981-b1f121c67ac4,processes,f3b194e2-8b92-3289-8981-b1f121c67ac4.json,methanol
+"market for methanol | methanol | Cutoff, U",f9a3377a-bbba-32ae-9329-e78f6ccc7557,processes,f9a3377a-bbba-32ae-9329-e78f6ccc7557.json,methanol
+"propylene production, from methanol-to-propylene conversion | petrol, low-sulfur | Cutoff, U",fbe20264-424e-396d-aad4-d17778e7691a,processes,fbe20264-424e-396d-aad4-d17778e7691a.json,methanol

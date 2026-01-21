@@ -1,0 +1,291 @@
+type,name,amount
+Environmental,"methanol, from biomass",1.0007671280182213
+Environmental,Polonium-210,1.5113837595865393e-06
+Environmental,dithiocarbamate-compound,6.685424540258353e-06
+Environmental,Acetaldehyde,4.228062630829666e-07
+Environmental,"natural gas, high pressure",0.010354396257983105
+Environmental,Toluene,3.2454267651093603e-07
+Environmental,Nickel II,4.2987067718825145e-08
+Environmental,Butane,4.0569020714498783e-07
+Environmental,"electricity, medium voltage",0.003729441145111456
+Environmental,"sodium chlorate, powder",0.009477889539147
+Environmental,Mercury II,4.1496200074340955e-10
+Environmental,Aluminium III,1.6338697406250096e-07
+Environmental,"waste wood, untreated",0.0007549643539010558
+Environmental,hard coal,0.00011019059189584366
+Environmental,Propanol,4.5363472109250926e-11
+Environmental,"Particulate Matter, > 2.5 um and < 10um",2.3542984379385818e-06
+Environmental,Hydrogen fluoride,1.813946620969815e-08
+Environmental,Nitrogen,5.086821783026944e-05
+Environmental,Fluorine,4.7762555994797404e-08
+Environmental,heavy fuel oil,0.006774896445341467
+Environmental,Dinitrogen monoxide,1.5915786694341719e-06
+Environmental,"solvent, organic",6.534584614514743e-08
+Environmental,Chlorine,1.7194667588720318e-07
+Environmental,Formaldehyde,2.1914065530932116e-06
+Environmental,"BOD5, Biological Oxygen Demand",0.0003023758241490819
+Environmental,"Particulate Matter, < 2.5 um",0.00015998836614302176
+Environmental,Scandium,1.0804849506901236e-11
+Environmental,Radium-226,2.123398682897637e-07
+Environmental,methanol,0.0007395132380249958
+Environmental,Hydrogen sulfide,1.8059679337485968e-05
+Environmental,triazine-compound,6.685424540258353e-06
+Environmental,tap water,0.03150315345906402
+Environmental,"Dioxins, measured as 2,3,7,8-tetrachlorodibenzo-p-dioxin",5.300068295751086e-15
+Environmental,Ethylene,3.381629759003243e-07
+Environmental,biogas,0.002942881953994019
+Environmental,Isopropanol,7.188347151564836e-07
+Environmental,Sulfuric acid,1.7348895063536726e-06
+Environmental,"hydrogen peroxide, without water, in 50% solution state",0.003449732195544002
+Environmental,Thorium-228,9.805340888621356e-08
+Environmental,Sulfur oxides,4.175223629437694e-05
+Environmental,"PAH, polycyclic aromatic hydrocarbons",7.21956821245255e-08
+Environmental,Potassium I,2.237360922529865e-05
+Environmental,Lead II,2.702918384907924e-08
+Environmental,Uranium,6.315219895422329e-11
+Environmental,adipic acid,5.659399755190986e-08
+Environmental,"Methane, non-fossil",4.78696881619176e-05
+Environmental,"Carbon monoxide, non-fossil",0.005058082748692641
+Environmental,Molybdenum VI,2.64845193251511e-09
+Environmental,Acetic acid,2.4805228618550777e-07
+Environmental,"Hydrocarbons, aliphatic, alkanes, unspecified",1.087308495218699e-06
+Environmental,green liquor dregs,0.0037194268096518404
+Environmental,Ethyl benzene,2.8657165020395226e-08
+Environmental,"electricity, high voltage",0.00978763061188744
+Environmental,"pulpwood, hardwood, measured as solid wood under bark",0.0015827584435848027
+Environmental,Strontium II,3.489967533933764e-09
+Environmental,"hydrochloric acid, without water, in 30% solution state",1.9072911563636404e-06
+Environmental,"diesel, burned in building machine",0.006999210802342894
+Environmental,Hexachlorobenzene,6.877682747246547e-15
+Environmental,Bromine,5.751106919727806e-08
+Environmental,Sulfur dioxide,7.066141290372546e-05
+Environmental,Ammonia,1.3649972747386975e-05
+Environmental,Ethanol,8.059584472244482e-08
+Environmental,"Particulate Matter, > 10 um",4.166387222924533e-06
+Environmental,Cobalt II,9.290744133234055e-09
+Environmental,Hydrochloric acid,1.2768358021022666e-06
+Environmental,"wood ash mixture, pure",0.0015156847859205398
+Environmental,Chromium VI,3.1269220148117055e-10
+Environmental,limestone residue,0.0018259411520427198
+Environmental,Iron ion,3.8300425747647833e-07
+Environmental,Iodine,5.339484005477697e-10
+Environmental,municipal solid waste,0.00019037290390010392
+Environmental,Propanal,1.90729115636364e-07
+Environmental,"DOC, Dissolved Organic Carbon",0.0030719368042527954
+Environmental,Magnesium,3.1899923977381733e-06
+Environmental,"Hydrocarbons, aliphatic, unsaturated",3.0257116365982153e-06
+Environmental,Phenol,3.0519945111482275e-07
+Environmental,Water,0.0446721219532919
+Environmental,"quicklime, milled, loose",0.006447826226522513
+Environmental,m-Xylene,2.3048699180607934e-07
+Environmental,Thorium-232,6.120149233110976e-08
+Environmental,Methyl ethyl ketone,1.882596531990223e-07
+Environmental,"AOX, Adsorbable Organic Halides",7.032593552823428e-05
+Environmental,chlorine dioxide,0.0035328881524642826
+Environmental,spent solvent mixture,2.8514919621638405e-08
+Environmental,light fuel oil,2.5072478922908384e-05
+Environmental,Phosphorus,1.4581497521421628e-05
+Environmental,"chemical, inorganic",0.00010622825532204336
+Environmental,"Carbon dioxide, fossil",0.045749687047589055
+Environmental,Manganese II,1.6273843263788997e-07
+Environmental,waste packaging paper,-0.00010089950500871384
+Environmental,hydrazine,8.343005129263872e-07
+Environmental,Methanol,2.1260423652822743e-05
+Environmental,Selenium IV,2.689482858445528e-09
+Environmental,electronics scrap,-0.00022049857203669242
+Environmental,Copper ion,5.466617294156189e-09
+Environmental,"NMVOC, non-methane volatile organic compounds",9.854054885941328e-06
+Environmental,Zinc II,4.991893801599928e-07
+Environmental,magnesium sulfate,0.00028895269840964406
+Environmental,fatty alcohol,7.477403258502986e-05
+Environmental,Pentachlorophenol,7.737600414924152e-12
+Environmental,Pentane,6.951374375908738e-07
+Environmental,"Carbon dioxide, non-fossil, resource correction",0.47200264544485726
+Environmental,"waste plastic, mixture",1.6436446044594496e-06
+Environmental,Radon-222,4.6933759160340294e-08
+Environmental,"iron scrap, unsorted",-0.0001694171100875828
+Environmental,"sodium hypochlorite, without water, in 15% solution state",1.765849930941245e-05
+Environmental,"calcium carbonate, precipitated",0.0007019979110442713
+Environmental,Calcium II,6.175376893285904e-06
+Environmental,manganese,1.2356526598790506e-06
+Environmental,"aluminium scrap, post-consumer",-1.7982821741140064e-05
+Environmental,"phosphoric acid, industrial grade, without water, in 85% solution state",2.4187831709041774e-05
+Environmental,"EDTA, ethylenediaminetetraacetic acid",7.410919081440795e-05
+Environmental,Sodium I,1.4701594883027907e-06
+Environmental,sludge from pulp and paper production,0.0035014748450176375
+Environmental,ethylene glycol,7.362315251628354e-08
+Environmental,Propane,2.366219494499764e-07
+Environmental,Silicon,1.37530373743536e-06
+Environmental,"Carbon dioxide, non-fossil",1.3884767434046053
+Environmental,sodium hydrogen sulfite,0.0007272528525503842
+Environmental,urea,1.7956247615258046e-05
+Environmental,Titanium ion,3.9396822160144165e-09
+Environmental,waste mineral oil,0.0006286898676172144
+Environmental,Thallium I,6.240986139494696e-12
+Environmental,Arsenic ion,4.78618612347259e-09
+Environmental,4-Methyl-2-pentanone,1.570965115456968e-08
+Environmental,Boron,1.2645357860739367e-07
+Environmental,"Methane, fossil",4.972038145771547e-06
+Environmental,Oxygen,0.837212122745645
+Environmental,"oxygen, liquid",0.010636923768191255
+Environmental,"sawlog and veneer log, softwood, measured as solid wood under bark",1.2656916432586587e-06
+Environmental,4-Methyl-2-pentanol,2.191463624899586e-12
+Environmental,"Carbon monoxide, fossil",0.00010795408796584066
+Environmental,Uranium-238,1.776808594948744e-07
+Environmental,Acetylene,5.636049598338757e-08
+Environmental,Thorium,3.9066200083745165e-11
+Environmental,"sodium hydroxide, without water, in 50% solution state",0.01681529431276035
+Environmental,"Hydrocarbons, aromatic",4.0325987468686444e-08
+Environmental,Radium-228,2.942092908324968e-07
+Environmental,peat,0.0010964538801072454
+Environmental,Nitrogen oxides,0.0009071899196148623
+Environmental,Benzo(a)pyrene,4.674661676791653e-10
+Environmental,Propionic acid,1.1582076336418863e-08
+Environmental,pulp factory,2.6539392079999268e-11
+Environmental,Chromium III,9.381978675657268e-09
+Environmental,"wood chips, wet, measured as dry mass",0.221609984964559
+Environmental,Ethane,1.6908148795016164e-07
+Environmental,Vanadium V,2.7021845037988097e-07
+Environmental,"aluminium sulfate, powder",0.00042013276965679086
+Environmental,"propane, burned in building machine",0.0006766098929474435
+Environmental,sulfuric acid,0.014545677115746624
+Environmental,Cadmium II,1.3975372876013287e-09
+Environmental,Barium II,3.161554415133678e-09
+Environmental,Acrolein,1.7488954127147192e-07
+Environmental,spent antifreezer liquid,3.896959156719219e-08
+Environmental,"Water, unspecified natural origin",0.04420993679182369
+Environmental,Lead-210,8.22816989622832e-07
+Environmental,"hazardous waste, for incineration",4.183056283384392e-05
+Environmental,Radon-220,4.6933759160340294e-08
+Environmental,"waste textile, soiled",9.85204939554569e-07
+Environmental,lubricating oil,1.7334152004209303e-06
+Environmental,"sugar, from sugar beet",5.917034716937609e-06
+Environmental,Propylene,5.636049598338757e-08
+Environmental,Benzene,9.268946135503427e-07
+Environmental,"chemical, organic",0.00025881165087579826
+Environmental,"Xylenes, unspecified",3.649053843914409e-08
+Environmental,"residual softwood, wet",2.756817193283797e-05
+Environmental,"Suspended solids, unspecified",0.0005205702417780595
+Environmental,Acetone,4.0296079478806544e-08
+Environmental,Beryllium II,3.161554415133678e-11
+Environmental,"TOC, Total Organic Carbon",0.0030719368042527954
+Environmental,"copper scrap, sorted, pressed",-1.8929286043305344e-06
+Environmental,"limestone, milled, loose",0.0006663494239508833
+Environmental,Antimony ion,2.822622859176928e-10
+Environmental,"retention aid, for paper production",3.563673871798822e-07
+Environmental,"sodium chloride, powder",0.00014591021528101992
+Environmental,"sodium sulfate, anhydrite",5.94283945857586e-06
+Environmental,Tin ion,2.4092150078390147e-11
+Environmental,sodium formate,1.5054026434990866e-05
+Environmental,Potassium-40,2.246284513845898e-07
+Environmental,digester sludge,-0.001276318760652735
+Environmental,malusil,0.002345640354154478
+Environmental,"bark chips, wet, measured as dry mass",0.028641417293766076
+Environmental,"heat, district or industrial, other than natural gas",0.026693577341926573
+Environmental,"COD, Chemical Oxygen Demand",0.00842969168739443
+Environmental,Goods produced by forced labour; no data,0.068484293101862
+Environmental,"Health expenditure, total; very low risk",0.068484293101862
+Environmental,Political stability and absence of violence; very low risk,0.068484293101862
+Environmental,Frequency of forced labour; very low risk,0.068484293101862
+Environmental,Access to internet; low risk,0.068484293101862
+Environmental,"Health expenditure, external resources; no risk",0.068484293101862
+Environmental,Extraction of ores; low risk,0.068484293101862
+Environmental,Labour productivity; low risk,0.068484293101862
+Environmental,Female genital mutilation 0-14; no data,0.068484293101862
+Environmental,"Youth illiteracy rate, female; no data",0.068484293101862
+Environmental,Number of strikes; medium risk,0.068484293101862
+Environmental,Internet freedom scores; very low risk,0.068484293101862
+Environmental,Extraction of biomass (related to area); medium risk,0.068484293101862
+Environmental,"Living wage, per month; high risk",0.068484293101862
+Environmental,Internally displaced people; low risk,0.068484293101862
+Environmental,Social protection expenditures; very low risk,0.068484293101862
+Environmental,R&D expenditures; very low risk,0.068484293101862
+Environmental,Rate of researchers; very low risk,0.068484293101862
+Environmental,Embodied value added total; medium opportunity,0.068484293101862
+Environmental,Freedom of the press; medium risk,0.068484293101862
+Environmental,Pollution level of the country; low risk,0.068484293101862
+Environmental,Safe access to drinking water coverage; low risk,0.068484293101862
+Environmental,Under-five mortality rate; very low risk,0.068484293101862
+Environmental,State of democracy; very low risk,0.068484293101862
+Environmental,International migrant workers in the sector; no data,0.068484293101862
+Environmental,Embodied CO2-eq footprint; medium risk,0.068484293101862
+Environmental,Youth unemployment; very low risk,0.068484293101862
+Environmental,Female with account at a financial institution; high opportunity,0.068484293101862
+Environmental,Level of industrial water use (related to total withdrawal); high risk,0.068484293101862
+Environmental,Extraction of biomass (related to population); very low risk,0.068484293101862
+Environmental,Paid maternity leave; medium opportunity,0.068484293101862
+Environmental,"Children in employment, female; very low risk",0.068484293101862
+Environmental,Presence of anti-competitive behaviour or violation of anti-trust and monopoly legislation; no data,0.068484293101862
+Environmental,Population below national poverty line; no data,0.068484293101862
+Environmental,Net migration rate; low risk,0.068484293101862
+Environmental,Ecosystem services; medium risk,0.068484293101862
+Environmental,Extraction of industrial and construction minerals; high risk,0.068484293101862
+Environmental,Embodied water footprint; high risk,0.068484293101862
+Environmental,"Health expenditure, domestic general government; very low risk",0.068484293101862
+Environmental,Freedom of association and collective bargaining; low risk,0.068484293101862
+Environmental,Trade union density; medium risk,0.068484293101862
+Environmental,Biodiversity & habitat; medium risk,0.068484293101862
+Environmental,Global terrorism index; low risk,0.068484293101862
+Environmental,Life expectancy at birth; very low risk,0.068484293101862
+Environmental,Homicides; very low risk,0.068484293101862
+Environmental,"Sector average wage, per month; no data",0.068484293101862
+Environmental,"Informal employment, male; no data",0.068484293101862
+Environmental,"Weekly hours of work per employee, male; low risk",0.068484293101862
+Environmental,Violations of mandatory health and safety standards; very low risk,0.068484293101862
+Environmental,Data protection and privacy; very low risk,0.068484293101862
+Environmental,"Household air pollution attributable DALYs, female; very low risk",0.068484293101862
+Environmental,Access to electricity; very low risk,0.068484293101862
+Environmental,Presence of sufficient safety measures; no data,0.068484293101862
+Environmental,Emigration rate; very low risk,0.068484293101862
+Environmental,Gender wage gap; very low risk,0.068484293101862
+Environmental,Certified environmental management systems; medium risk,0.068484293101862
+Environmental,Women in the sectoral labour force; high risk,0.068484293101862
+Environmental,"Youth illiteracy rate, total; no data",0.068484293101862
+Environmental,Global freedom scores; very low risk,0.068484293101862
+Environmental,"Illiteracy rate, female; medium risk",0.068484293101862
+Environmental,"Mean years of schooling, total; very low risk",0.068484293101862
+Environmental,Rate of non-fatal accidents at workplace; low risk,0.068484293101862
+Environmental,"Household air pollution attributable DALYs, male; very low risk",0.068484293101862
+Environmental,"Illiteracy rate, male; no data",0.068484293101862
+Environmental,Level of industrial water use (related to renewable water resources); high risk,0.068484293101862
+Environmental,Public sector corruption; very low risk,0.068484293101862
+Environmental,Presence of indigenous population; medium risk,0.068484293101862
+Environmental,Extraction of fossil fuels; low risk,0.068484293101862
+Environmental,Immigration rate; very low risk,0.068484293101862
+Environmental,Embodied CO2 footprint; medium risk,0.068484293101862
+Environmental,Active involvement of enterprises in corruption and bribery; no data,0.068484293101862
+Environmental,Female genital mutilation 15-49; no data,0.068484293101862
+Environmental,Evidence of violations of laws and employment regulations; very high risk,0.068484293101862
+Environmental,"Child marriage, male; very low risk",0.068484293101862
+Environmental,"Children in employment, male; low risk",0.068484293101862
+Environmental,Gender inequalities; very low risk,0.068484293101862
+Environmental,"Minimum wage, per month; very low risk",0.068484293101862
+Environmental,"Informal employment, total; no data",0.068484293101862
+Environmental,Trafficking in persons; medium risk,0.068484293101862
+Environmental,Food insecurity; no risk,0.068484293101862
+Environmental,"Informal employment, female; no data",0.068484293101862
+Environmental,International migrant stock; low risk,0.068484293101862
+Environmental,Social responsibility along the supply chain; very low risk,0.068484293101862
+Environmental,Indigenous people rights protection index; low risk,0.068484293101862
+Environmental,Unemployment rate in the country; very low risk,0.068484293101862
+Environmental,"Mean years of schooling, male; very low risk",0.068484293101862
+Environmental,"Children in employment, total; low risk",0.068484293101862
+Environmental,"Mean years of schooling, female; very low risk",0.068484293101862
+Environmental,Number of threatened species; high risk,0.068484293101862
+Environmental,Online consumer protection legislation; very low risk,0.068484293101862
+Environmental,Contribution to economic development; medium opportunity,0.068484293101862
+Environmental,Men in the sectoral labour force; low risk,0.068484293101862
+Environmental,"Child marriage, female; very low risk",0.068484293101862
+Environmental,"Youth illiteracy rate, male; no data",0.068484293101862
+Environmental,Embodied forest area footprint; no risk,0.068484293101862
+Environmental,Asylum seekers rate; very low risk,0.068484293101862
+Environmental,Sanitation coverage; very low risk,0.068484293101862
+Environmental,"Health expenditure, out-of-pocket; low risk",0.068484293101862
+Environmental,Waste management; very low risk,0.068484293101862
+Environmental,Rate of fatal accidents at workplace; low risk,0.068484293101862
+Environmental,"Weekly hours of work per employee, female; medium risk",0.068484293101862
+Environmental,Public expenditure on education; high risk,0.068484293101862
+Environmental,"Illiteracy rate, total; medium risk",0.068484293101862
+Environmental,Animal protection; high risk,0.068484293101862
+Environmental,Embodied agricultural area footprint; no risk,0.068484293101862
+Environmental,Global peace index; very low risk,0.068484293101862

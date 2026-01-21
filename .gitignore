@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Whitelist directories (so git can check inside them)
+!*/
+
+# Whitelist python files
+!*.py
+
+# Whitelist this file
+!.gitignore

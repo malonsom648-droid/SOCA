@@ -1,0 +1,1 @@
+{"@type":"FlowProperty","@id":"b7ffb330-95a8-4815-a78c-47fcdee3b768","name":"Length*Time","category":"Technical flow properties","version":"02.08.000","flowPropertyType":"PHYSICAL_QUANTITY","unitGroup":{"@type":"UnitGroup","@id":"326eb58b-e5b3-4cea-b45a-2398c25109f8","name":"Units of length*time","category":"Technical unit groups"}}

@@ -1,0 +1,5 @@
+bw2data
+bw2io
+bw2calc
+jupyter
+pandas

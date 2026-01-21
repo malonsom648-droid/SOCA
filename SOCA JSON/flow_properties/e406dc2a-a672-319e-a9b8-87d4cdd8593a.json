@@ -1,0 +1,1 @@
+{"@type":"FlowProperty","@id":"e406dc2a-a672-319e-a9b8-87d4cdd8593a","name":"Guest night","category":"Technical flow properties","version":"02.08.000","flowPropertyType":"PHYSICAL_QUANTITY","unitGroup":{"@type":"UnitGroup","@id":"4a4f6060-85a7-3ad8-961b-00844a2dfa96","name":"Units of person*time","category":"Technical unit groups"}}
